@@ -485,8 +485,8 @@ O 는 값 제공, `null` / `[]` 는 해당 사건 종류에 없음을 뜻합니�
 
 | 필드 | 타입 | 설명 |
 |---|---|---|
-| `designatedCountries` | array | 진입 대상 지정국가 코드 |
-| `dueDate` | date | 국내진입 마감일 |
+| `designatedCountries` | array | 진입 대상 지정국가 코드. 지정국가 칸에 국가 대신 마감일이 입력된 사건은 `[]` |
+| `dueDate` | date | 국내진입 마감일. 마감일 칸이 비어 있고 지정국가 칸에 날짜가 입력된 사건은 그 날짜 |
 | `completed` | string | 완료 여부. 값: `Y`, `N`, 미선택 `""` |
 | `completedDate` | date | 진입 완료일 |
 | `filedCountries` | array | 실제 출원(진입)한 국가코드 |
